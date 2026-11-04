@@ -16,7 +16,7 @@ namespace uzd3
             double P = a + b + c;
             Console.WriteLine("Hipotenūza c = " + c);
             Console.WriteLine("Laukums S = " + S);
-            Console.WriteLine("Perimetrs P =" + P );     
+            Console.WriteLine("Perimetrs P =" + P );     //pierakstu komentaru
 
         }
     }
